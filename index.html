@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08121b"><link rel="manifest" href="manifest.webmanifest"><title>DEVINE BACCARAT AI</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand">♛ ROYAL <b>BACCARAT AI</b><small>SHOE COMPOSITION ANALYZER</small></div><button class="lock-btn" id="lockBtn" type="button">🔒 Lock</button><div class="shoe"><span id="shoeLabel">8-DECK SHOE</span><b id="remaining">416</b><small>CARDS REMAIN</small></div></header>
+<main>
+<section class="hero"><div><div class="kicker">CARD-COUNTING ASSISTANT</div><h1>Read the shoe.<br><em>Not the future.</em></h1><p>Manually enter exposed cards, estimate remaining-shoe composition and compare simulated hand probabilities. No camera is used.</p></div><div class="shoe-art">♠<span>♦</span>♣</div></section>
+<section class="panel">
+<div class="row title"><div><div class="kicker">01 / SHOE SETTINGS</div><h2>Counting setup</h2></div><button class="outline" id="resetShoe">New shoe</button></div>
+<div class="settings"><label>Decks in shoe<select id="decks"><option>8</option><option>6</option><option>4</option><option>2</option><option>1</option></select></label><div class="stat"><small>Cards recorded</small><b id="recorded">0</b></div><div class="stat"><small>Hands entered</small><b id="hands">0</b></div></div>
+<div class="kicker sub">RECORD EXPOSED CARDS</div><p class="hint">Tap each card rank as it appears at the table, or type the completed hand below. Camera scanning is not included. 10/J/Q/K all count as baccarat value 0.</p>
+<div class="rank-grid" id="rankGrid"></div><div class="row"><button class="outline" id="undo">Undo last card</button><button class="outline" id="clearCards">Clear shoe records</button></div>
+<div class="history" id="history">No cards recorded yet.</div>
+</section>
+<section class="panel manual-entry">
+<div class="kicker">02 / MANUAL HAND ENTRY</div><h2>Enter completed hand</h2>
+<p class="hint">Type Player and Banker cards directly, for example 92J and 3JK. No camera is used.</p>
+<div class="hand-entry"><label>PLAYER cards<input id="playerCards" placeholder="Example: 92J or A, 7, 3"></label><label>BANKER cards<input id="bankerCards" placeholder="Example: 3JK or 9, 6"></label></div>
+<div class="hand-entry settlement-inputs">
+<label>VIRTUAL BET<select id="betSide"><option value="Player">Player · 1:1</option><option value="Banker">Banker · 0.95:1</option><option value="Tie">Tie · 8:1</option></select></label>
+<label>BET AMOUNT<input id="betAmount" type="number" min="1" step="1" value="100"></label>
+</div>
+<div class="notice" id="settlementPreview">Enter the cards and virtual bet to calculate settlement. Player/Banker bets are returned only when the actual hand is a Tie.</div>
+<button class="goldbtn" id="addHand">SAVE HAND & UPDATE COUNT</button></section>
+<section class="panel prediction">
+<div class="row title"><div><div class="kicker">02 / SHOE ANALYSIS</div><h2>Next-hand estimate</h2></div><span class="pill" id="confidence">WAITING FOR DATA</span></div>
+<div class="no<section class="panel">
+<div class="kicker">03 / HAND HISTORY</div><h2>Recent completed hands</h2>
+<div id="log" class="log">No completed hands recorded.</div>
+</section>LOG</div><h2>Record completed hand</h2><p class="hint">Enter the cards dealt in order. This records all exposed cards and updates the next-hand estimate.</p>
+<div class="hand-entry"><label>PLAYER cards<input id="playerCards" placeholder="Example: 92J or A, 7, 3"></label><label>BANKER cards<input id="bankerCards" placeholder="Example: 3JK or 9, 6"></label></div>
+<div class="hand-entry settlement-inputs">
+<label>VIRTUAL BET<select id="betSide"><option value="Player">Player · 1:1</option><option value="Banker">Banker · 0.95:1</option><option value="Tie">Tie · 8:1</option></select></label>
+<label>BET AMOUNT<input id="betAmount" type="number" min="1" step="1" value="100"></label>
+</div>
+<div class="notice" id="settlementPreview">Enter the cards and virtual bet to calculate settlement. Player/Banker bets are returned only when the actual hand is a Tie.</div>
+<button class="goldbtn" id="addHand">SAVE HAND & UPDATE COUNT</button><div id="log" class="log">No completed hands recorded.</div>
+</section>
+<section class="panel rules"><div class="kicker">DRAWING RULES</div><h2>Standard baccarat rules</h2><ul><li>Card values: A = 1, 2–9 face value, 10/J/Q/K = 0.</li><li>Hand total is the last digit of the sum.</li><li>Player draws on 0–5, stands on 6–7; natural 8–9 stops both hands.</li><li>Banker follows the standard third-card table.</li><li>Player/Banker bets push on a Tie; this app focuses on outcome estimates, not cash betting.</li></ul></section>
+<footer>DEVINE BACCARAT AI · OFFLINE DEMO · NO LIVE CASINO CONNECTION · NO GUARANTEED EDGE</footer>
+</main><div id="toast"></div><div class="pin-overlay" id="pinOverlay">
+  <div class="pin-card">
+    <div class="pin-crown">♛</div><div class="kicker">DEVINE BACCARAT AI</div>
+    <h2 id="pinHeading">Create your security PIN</h2>
+    <p id="pinMessage">Set a 4–8 digit PIN to protect access on this device.</p>
+    <input id="pinInput" type="password" inputmode="numeric" maxlength="8" autocomplete="off" placeholder="Enter 4–8 digit PIN">
+    <input id="pinConfirm" type="password" inputmode="numeric" maxlength="8" autocomplete="off" placeholder="Confirm PIN" hidden>
+    <div class="pin-error" id="pinError"></div>
+    <button class="goldbtn" id="pinAction" type="button">SET PIN</button>
+    <button class="pin-secondary" id="pinCancel" type="button" hidden>Cancel</button>
+  </div>
+</div>
+<script src="app.js"></script></body></html>
